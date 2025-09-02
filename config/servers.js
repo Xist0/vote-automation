@@ -1,0 +1,18 @@
+module.exports = [
+    { id: 1, name: 'Сервер 1', url: 'https://wargm.ru/server/62508/votes' },
+    { id: 2, name: 'Сервер 2', url: 'https://wargm.ru/server/63833/votes' },
+    { id: 3, name: 'Сервер 3', url: 'https://wargm.ru/server/73895/votes' },
+    { id: 4, name: 'Сервер 4', url: 'https://wargm.ru/server/51958/votes' },
+    { id: 5, name: 'Сервер 5', url: 'https://wargm.ru/server/52385/votes' },
+    { id: 6, name: 'Сервер 6', url: 'https://wargm.ru/server/52837/votes' },
+    { id: 7, name: 'Сервер 7', url: 'https://wargm.ru/server/52838/votes' },
+    { id: 8, name: 'Сервер 8', url: 'https://wargm.ru/server/53403/votes' },
+    { id: 9, name: 'Сервер 9', url: 'https://wargm.ru/server/53823/votes' },
+    { id: 10, name: 'Сервер 10', url: 'https://wargm.ru/server/54346/votes' },
+    { id: 11, name: 'Сервер 11', url: 'https://wargm.ru/server/54416/votes' },
+    { id: 12, name: 'Сервер 12', url: 'https://wargm.ru/server/54696/votes' },
+    { id: 13, name: 'Сервер 13', url: 'https://wargm.ru/server/54938/votes' },
+    { id: 14, name: 'Сервер 14', url: 'https://wargm.ru/server/58077/votes' },
+    { id: 15, name: 'Сервер 15', url: 'https://wargm.ru/server/58167/votes' },
+    { id: 16, name: 'Сервер 16', url: 'https://wargm.ru/server/61077/votes' },
+  ];
